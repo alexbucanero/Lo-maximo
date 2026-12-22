@@ -1,1 +1,1 @@
-Este es un supercopier hecho en c y pytgon lo pueden descargar y probar
+Este es un supercopier hecho en c y python lo pueden descargar y probar
