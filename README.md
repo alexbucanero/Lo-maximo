@@ -20,4 +20,4 @@ Copiador de archivos para Windows con progreso real, pausa y **reanudación auto
 - Permisos de administrador para instalar
 
 ## Web oficial
-[Más información y video](https://alexbucanero.github.io/Lo-maximo/)
+[Más información y video](https://alexbucanero.github.io)
